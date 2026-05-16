@@ -1,0 +1,21 @@
+{
+  "name": "live-news-chatbot",
+  "version": "1.0.0",
+  "description": "A real-time news, election, and cricket update chatbot built with plain Node.js.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "chatbot",
+    "news",
+    "cricket",
+    "elections",
+    "rss"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

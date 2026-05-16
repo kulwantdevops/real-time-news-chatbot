@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LivePulse News Chatbot</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="side-panel" aria-label="Live sources">
+        <div class="brand-row">
+          <span class="brand-mark" aria-hidden="true">LP</span>
+          <div>
+            <h1>LivePulse</h1>
+            <p>Real-time news assistant</p>
+          </div>
+        </div>
+
+        <section class="source-block" aria-label="Supported updates">
+          <h2>Sources</h2>
+          <div class="source-list">
+            <span>BBC News</span>
+            <span>Google News</span>
+            <span>Bing News</span>
+            <span>ESPNcricinfo</span>
+          </div>
+        </section>
+
+        <section class="source-block" aria-label="Quick prompts">
+          <h2>Quick Ask</h2>
+          <button class="prompt-chip" type="button" data-prompt="Show popular news headlines right now">Popular news</button>
+          <button class="prompt-chip" type="button" data-prompt="Latest India election updates">Election updates</button>
+          <button class="prompt-chip" type="button" data-prompt="Latest cricket updates and IPL news">Cricket updates</button>
+          <button class="prompt-chip" type="button" data-prompt="Technology headlines in India">Tech news</button>
+        </section>
+      </aside>
+
+      <section class="chat-panel" aria-label="Chatbot">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">Live web response</p>
+            <h2>Ask about news, elections, or cricket</h2>
+          </div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Online
+          </div>
+        </header>
+
+        <div class="chat-log" id="chatLog" aria-live="polite">
+          <article class="message bot-message">
+            <div class="avatar" aria-hidden="true">LP</div>
+            <div class="bubble">
+              <p>Hi. Ask me for popular internet news, election updates, cricket updates, or any specific topic. I will fetch current source links and summarize the freshest results.</p>
+            </div>
+          </article>
+        </div>
+
+        <form class="chat-form" id="chatForm">
+          <label class="sr-only" for="messageInput">Ask a question</label>
+          <input
+            id="messageInput"
+            name="message"
+            type="text"
+            autocomplete="off"
+            placeholder="Try: latest cricket score updates, election results, AI news..."
+            required
+          >
+          <button type="submit" aria-label="Send message">
+            <span aria-hidden="true">Send</span>
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
